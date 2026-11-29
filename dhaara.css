@@ -94,8 +94,10 @@
         background: #fff !important;
     }
 }
+/* DHAARA – mobile horizontal overflow fix */
 @media only screen and (max-width: 767px) {
     .overall-wrapper {
-        overflow: visible !important;
+        overflow-x: clip !important;
+        overflow-y: visible !important;
     }
 }
