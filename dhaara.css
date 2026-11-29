@@ -96,7 +96,6 @@
 }
 @media only screen and (max-width: 767px) {
     .overall-wrapper {
-        overflow-x: hidden !important;
-        overflow-y: visible !important;
+        overflow: visible !important;
     }
 }
