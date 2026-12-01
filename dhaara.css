@@ -101,3 +101,6 @@
         overflow-y: visible !important;
     }
 }
+.image{position:relative!important}
+.image .flags-default{position:absolute!important;left:50%!important;bottom:20px!important;transform:translateX(-50%)!important;display:flex!important;align-items:center!important;flex-direction:column-reverse!important;gap:8px!important}
+.image .flag{position:static;margin:0}
